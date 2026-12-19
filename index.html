@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>प्रवीण खाद बीज भंडार</title>
+<meta name="claude:search" content="Hindi website for a village agri shop selling fertilizer, seeds, pesticides and vegetable plants. Farmers book saplings like karela, lauki, khira and papaya by WhatsApp or phone. Green and saffron colours with simple plant drawings. Similar to a nursery and krishi kendra page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --head:#17432a; --head-ink:#ffffff; --page:#f3f8ef; --card:#ffffff; --ink:#1c2a20; --muted:#55645a;
+  --line:#d3e3cb; --accent:#f2a900; --accent-ink:#2b1d00; --wa:#128c4a; --wa-ink:#ffffff; --pic:#e8f3e1;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --head:#0e2a1a; --page:#0f1712; --card:#18241c; --ink:#eef4ea; --muted:#a8b8ac; --line:#2a3b2f;
+    --wa:#25d366; --wa-ink:#06260f; --pic:#213428; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --head:#0e2a1a; --page:#0f1712; --card:#18241c; --ink:#eef4ea; --muted:#a8b8ac; --line:#2a3b2f;
+  --wa:#25d366; --wa-ink:#06260f; --pic:#213428; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-family:"Mukta",system-ui,sans-serif;font-size:18px;line-height:1.55;padding-bottom:84px}
+h1,h2,h3{font-family:"Baloo 2","Mukta",system-ui,sans-serif;margin:0;line-height:1.25}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header{background:var(--head);color:var(--head-ink);padding:26px 16px 22px;text-align:center;border-bottom:6px solid var(--accent)}
+header h1{font-size:clamp(1.9rem,7.5vw,3.2rem);font-weight:800}
+header p{margin:4px 0 0;opacity:.92}
+.book{background:var(--accent);color:var(--accent-ink);border-radius:12px;padding:16px 18px;margin:18px 0 6px}
+.book h2{font-size:1.45rem}
+.book p{margin:4px 0 0;font-weight:600}
+h2.sec{font-size:1.5rem;margin:26px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.pic{background:var(--pic);padding:8px 0 0}
+.pic svg{display:block;width:100%;height:150px}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body h3{font-size:1.3rem}
+.price{font-weight:700;font-size:1.1rem}
+.price.ask{color:var(--muted);font-weight:400;font-size:1rem}
+.qty{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.qty input{width:80px;font:inherit;padding:6px 8px;border:2px solid var(--line);border-radius:8px;background:var(--page);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;font:inherit;font-weight:700;text-decoration:none;border:0;border-radius:10px;padding:11px 14px;cursor:pointer}
+.btn.wa{background:var(--wa);color:var(--wa-ink);margin-top:auto}
+.btn:focus-visible,.qty input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.shop{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.shop .card{padding:16px}
+.shop ul{margin:8px 0 0;padding-left:20px}
+.note{color:var(--muted);font-size:.95rem;margin:10px 0 0}
+.info{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:18px;margin:26px 0 24px}
+.info dl{margin:10px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
+.info dt{font-weight:700}
+.info dd{margin:0}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--head);border-top:3px solid var(--accent)}
+.bar .btn{flex:1;padding:12px}
+.bar .call{background:var(--accent);color:var(--accent-ink)}
+.bar .wa{background:var(--wa);color:var(--wa-ink)}
+</style>
+</head>
+<body>
+<header>
+  <h1>प्रवीण खाद बीज भंडार</h1>
+  <p>खाद, बीज, कीटनाशक और सब्जी के पौधे</p>
+  <p>सुबह 6 बजे से रात 9 बजे तक खुला</p>
+</header>
+
+<main class="wrap">
+  <section class="book" aria-label="बुकिंग की जानकारी">
+    <h2>पौधों की बुकिंग अभी से चालू है</h2>
+    <p>Advance सिर्फ ₹1 प्रति पौधा। दुकान पर आकर या UPI से दे सकते हैं।</p>
+    <p>पौधे कब मिलेंगे और UPI से advance कैसे देना है, यह जानने के लिए call या WhatsApp करें: 7754999984</p>
+  </section>
+
+  <h2 class="sec">सब्जी और फल के पौधे</h2>
+  <section class="grid" id="plants"></section>
+
+  <h2 class="sec">दुकान पर मिलने वाला सामान</h2>
+  <section class="shop">
+    <article class="card"><h3>खाद</h3>
+      <ul><li>यूरिया</li><li>डीएपी (DAP)</li><li>एनपीके (NPK)</li><li>पोटाश</li><li>जिंक सल्फेट</li><li>वर्मी कम्पोस्ट</li></ul></article>
+    <article class="card"><h3>बीज</h3>
+      <ul><li>सब्जियों के बीज (लौकी, करेला, खीरा, टमाटर, मिर्च)</li><li>धान</li><li>गेहूँ</li><li>मक्का</li><li>दलहन (अरहर, मूँग)</li></ul></article>
+    <article class="card"><h3>कीटनाशक</h3>
+      <ul><li>कीटनाशक दवा</li><li>फफूंदनाशक दवा</li><li>खरपतवारनाशक दवा</li><li>जैविक (नीम आधारित) दवा</li></ul>
+      <p class="note">दवा डालने से पहले पैकेट पर लिखा तरीका पढ़ें, या दुकान पर पूछ लें।</p></article>
+  </section>
+  <p class="note">सामान उपलब्ध है या नहीं और भाव जानने के लिए call या WhatsApp करें: 7754999984</p>
+
+  <section class="info" aria-labelledby="visit">
+    <h2 id="visit">दुकान पर आइए</h2>
+    <dl>
+      <dt>पता</dt><dd>जंगल लुआथाहा, गोररिया, कुशीनगर, उत्तर प्रदेश 274303</dd>
+      <dt>समय</dt><dd>सुबह 6 बजे से रात 9 बजे तक</dd>
+      <dt>फ़ोन</dt><dd>7754999984 (call और WhatsApp)</dd>
+    </dl>
+  </section>
+</main>
+
+<nav class="bar" aria-label="सीधे संपर्क">
+  <a class="btn call" href="tel:+917754999984">Call करें</a>
+  <a class="btn wa" href="https://wa.me/917754999984?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener">WhatsApp करें</a>
+</nav>
+
+<script>
+/* ===== यहाँ बदलाव करो: price खाली (null) रखने पर daam नहीं दिखेगा ===== */
+const PHONE = "917754999984";
+const ADVANCE_PER_PLANT = 1;
+const PLANTS = [
+  {name:"नेनुआ",  price:10,   fruit:"nenua"},
+  {name:"करेला",  price:10,   fruit:"karela"},
+  {name:"लौकी",   price:10,   fruit:"lauki"},
+  {name:"खीरा",   price:10,   fruit:"khira"},
+  {name:"केला",   price:15,   fruit:"kela"},
+  {name:"पपीता",  price:null, fruit:"papita"},
+  {name:"परवल",   price:null, fruit:"parval"}
+];
+/* ====================================================================== */
+
+const NS = "http://www.w3.org/2000/svg";
+const FRUIT = {
+  nenua:  '<ellipse rx="5" ry="17" fill="#8fc46a" stroke="#5f9a42" stroke-width="1.5"/>',
+  karela: '<ellipse rx="6" ry="16" fill="#3f8f3a" stroke="#1f5f26" stroke-width="2" stroke-dasharray="2 2.5"/>',
+  lauki:  '<path d="M-4 -16 Q-4 -6 -10 2 Q-12 14 0 15 Q12 14 10 2 Q4 -6 4 -16 Z" fill="#b8d98a" stroke="#86b05a" stroke-width="1.5"/>',
+  khira:  '<ellipse rx="6" ry="15" fill="#2f7d3a"/><path d="M-2 -13V13M2 -13V13" stroke="#74b36e" stroke-width="1.2"/>',
+  kela:   '<path d="M-8 -14Q-12 4 -2 14M0 -15Q-4 4 6 15M8 -14Q4 4 14 14" fill="none" stroke="#f2c200" stroke-width="7" stroke-linecap="round"/>',
+  papita: '<ellipse rx="10" ry="14" fill="#f08a24" stroke="#c86a10" stroke-width="1.5"/><ellipse cx="-3" cy="-4" rx="2" ry="4" fill="#fff" opacity=".25"/>',
+  parval: '<ellipse rx="6.5" ry="11" fill="#7bbf5a"/><path d="M-3 -9V9M0 -10V10M3 -9V9" stroke="#3b7a2b" stroke-width="1"/>'
+};
+function drawing(fruit, label){
+  return '<svg viewBox="0 0 120 130" role="img" aria-label="' + label + ' का पौधा">' +
+    '<path d="M60 96V48" stroke="#3a8a3a" stroke-width="4" stroke-linecap="round" fill="none"/>' +
+    '<ellipse cx="46" cy="52" rx="16" ry="8" transform="rotate(-25 46 52)" fill="#58b04a"/>' +
+    '<ellipse cx="74" cy="44" rx="16" ry="8" transform="rotate(25 74 44)" fill="#6cc25a"/>' +
+    '<ellipse cx="60" cy="36" rx="7" ry="12" fill="#7fd06c"/>' +
+    '<g transform="translate(92 74) rotate(12)">' + FRUIT[fruit] + '</g>' +
+    '<path d="M30 96H90L82 124H38Z" fill="#a8683a"/><rect x="26" y="92" width="68" height="8" rx="3" fill="#8a5028"/></svg>';
+}
+
+const grid = document.getElementById("plants");
+PLANTS.forEach((p, i) => {
+  const card = document.createElement("article"); card.className = "card";
+  const pic = document.createElement("div"); pic.className = "pic"; pic.innerHTML = drawing(p.fruit, p.name);
+  const body = document.createElement("div"); body.className = "body";
+  const h = document.createElement("h3"); h.textContent = p.name;
+  const pr = document.createElement("div");
+  if (p.price == null) { pr.className = "price ask"; pr.textContent = "बुकिंग चालू है"; }
+  else { pr.className = "price"; pr.textContent = "₹" + p.price + " प्रति पौधा"; }
+  const q = document.createElement("label"); q.className = "qty";
+  q.append("कितने पौधे: ");
+  const inp = document.createElement("input"); inp.type = "number"; inp.min = "1"; inp.value = "10"; inp.inputMode = "numeric";
+  q.appendChild(inp);
+  const a = document.createElement("a"); a.className = "btn wa"; a.target = "_blank"; a.rel = "noopener";
+  a.textContent = p.name + " बुक करें";
+  function link(){
+    const n = Math.max(1, parseInt(inp.value, 10) || 1);
+    const msg = "नमस्ते, मुझे " + p.name + " के " + n + " पौधे बुक कराने हैं। (Advance ₹" + (n * ADVANCE_PER_PLANT) + ")";
+    a.href = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg);
+  }
+  inp.addEventListener("input", link); link();
+  body.append(h, pr, q, a); card.append(pic, body); grid.appendChild(card);
+});
+</script>
+</body>
+</html>
